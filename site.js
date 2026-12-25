@@ -75,7 +75,7 @@ if ('IntersectionObserver' in window) {
       if (!entry.isIntersecting) continue;
       enter.unobserve(entry.target);
       if (entry.target === demo) {
-        if (!demo.classList.contains('talk')) react('deboche');
+        if (!motion.matches && !demo.classList.contains('talk')) react('deboche');
       } else {
         entry.target.classList.add('appear');
       }
